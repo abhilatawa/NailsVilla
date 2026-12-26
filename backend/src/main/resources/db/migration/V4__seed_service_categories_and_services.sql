@@ -34,7 +34,7 @@ INSERT INTO services (
         'Acrylic Full Set',
         'A full set of acrylic nails, sculpted and shaped to your preference.',
         'Full acrylic set, sculpted and shaped',
-        'STARTING_FROM', NULL, 7000, NULL, NULL, 'CAD', 90, 15, TRUE, TRUE, 3
+        'STARTING_FROM', NULL, 6000, NULL, NULL, 'CAD', 90, 15, TRUE, TRUE, 3
     ),
     (
         (SELECT id FROM service_categories WHERE name = 'Acrylic'),
